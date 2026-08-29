@@ -1,0 +1,16 @@
+{
+  "name": "@debtwise/core",
+  "version": "1.0.0",
+  "private": true,
+  "main": "lib/index.ts",
+  "types": "lib/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.2"
+  }
+}

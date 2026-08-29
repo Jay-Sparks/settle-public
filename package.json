@@ -1,0 +1,12 @@
+{
+  "name": "settle-public",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "web": "npm run web -w @settle-public/mobile",
+    "export:web": "npm run export:web -w @settle-public/mobile",
+    "test": "npm test -w @debtwise/core",
+    "typecheck": "npm run typecheck -w @debtwise/core && npm run typecheck -w @settle-public/mobile"
+  }
+}

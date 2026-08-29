@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Settle Demo",
+    "slug": "settle-public",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
